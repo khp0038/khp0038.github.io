@@ -81,7 +81,7 @@
                                 <div className="flex-shrink-0 flex items-center gap-3">
                                     <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-emerald-100 shadow-sm bg-white">
                                         <img 
-                                            src="./Center_icon.png" 
+                                            src="./Center_icon.jpg" 
                                             alt="백세케어 로고" 
                                             className="w-full h-full object-cover"
                                             onError={(e) => {
@@ -96,7 +96,7 @@
                                     </div>
                                 </div>
 
-                                {/* Desktop Nav (수정사항 2: 유튜브 메뉴 추가) */}
+                                {/* Desktop Nav */}
                                 <nav className="hidden md:flex space-x-6 lg:space-x-8">
                                     {['센터 소개', '서비스 안내', '등급 안내', 'FAQ', '유튜브', '오시는 길'].map((item) => {
                                         let link = '#about';
@@ -115,7 +115,6 @@
                                     })}
                                 </nav>
 
-                                {/* 수정사항 1: 우측 상단 버튼 그룹 제거됨 */}
                                 <div className="hidden md:block w-10">
                                     {/* Spacer to keep layout balanced if needed, or just empty */}
                                 </div>
@@ -171,7 +170,7 @@
                                     🌟 개원 한 달 만에 이용자 400% 증가!
                                 </div>
                                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 text-shadow">
-                                    부모님을 위한 따뜻한 동행,<br/>
+                                    어르신을 위한 따뜻한 동행,<br/>
                                     <span className="text-yellow-300">백세케어</span>가 약속합니다.
                                 </h1>
                                 <p className="mt-4 max-w-2xl text-lg md:text-xl text-gray-100 mb-8 leading-relaxed">
@@ -179,7 +178,6 @@
                                     1급 사회복지사가 직접 관리하는 24시간 안심 돌봄 서비스.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-                                    {/* 수정사항 1: 버튼에 전화번호 추가 */}
                                     <a href="tel:010-8455-0038" className="bg-white text-emerald-800 hover:bg-gray-100 font-bold py-4 px-8 rounded-full shadow-lg transition flex items-center justify-center transform hover:-translate-y-1">
                                         <Icon name="phone-call" size={20} className="mr-2" /> 무료 등급상담 010-8455-0038
                                     </a>
@@ -188,17 +186,14 @@
                                     </a>
                                 </div>
                             </div>
-                            {/* Hero Image / Icon Placeholder */}
+                            {/* Hero Decorative Text Block */}
                             <div className="hidden md:block md:w-1/3 pl-10">
-                                <div className="bg-white/10 backdrop-blur-md p-6 rounded-3xl border border-white/20 shadow-2xl">
-                                    <img 
-                                        src="./Center_icon.png" 
-                                        alt="백세케어 아이콘" 
-                                        className="w-full h-auto rounded-2xl shadow-lg transform rotate-3 hover:rotate-0 transition duration-500"
-                                        onError={(e) => e.target.style.display='none'}
-                                    />
-                                    <p className="text-white text-center mt-4 font-medium opacity-90">
-                                        "내 부모님을 모신다는 마음으로<br/>정성을 다하겠습니다"
+                                <div className="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 shadow-2xl text-center transform hover:scale-105 transition duration-500">
+                                    <Icon name="heart-handshake" size={48} className="text-yellow-300 mx-auto mb-4 opacity-90" />
+                                    <h3 className="text-2xl font-extrabold text-white mb-3 tracking-tight">당신의 두 번째 가족</h3>
+                                    <div className="w-12 h-1 bg-emerald-400 mx-auto mb-5 rounded-full"></div>
+                                    <p className="text-white/90 text-lg font-medium leading-relaxed">
+                                        "내 부모님을 모신다는 마음으로<br/>가장 따뜻하고 안전한<br/>돌봄을 약속합니다"
                                     </p>
                                 </div>
                             </div>
@@ -236,7 +231,7 @@
                                     <div className="relative">
                                         <div className="absolute -top-4 -left-4 w-24 h-24 bg-orange-200 rounded-full opacity-50"></div>
                                         <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-emerald-200 rounded-full opacity-50"></div>
-                                        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Caregiver" className="relative rounded-3xl shadow-lg w-full object-cover h-96 z-10" />
+                                        <img src="./Kim_photo.png" alt="센터장 김숙자" className="relative rounded-3xl shadow-lg w-full object-cover h-96 z-10" onError={(e) => { e.target.onerror = null; e.target.src='https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'; }} />
                                         <div className="absolute bottom-6 right-6 z-20 bg-white/90 backdrop-blur px-6 py-4 rounded-xl shadow-xl border-l-4 border-emerald-500">
                                             <p className="font-bold text-gray-900 text-lg">센터장 김 숙 자</p>
                                             <p className="text-emerald-700 font-bold">1급 사회복지사</p>
@@ -354,16 +349,15 @@
                             <div className="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200">
                                 <div className="grid grid-cols-1 md:grid-cols-5 divide-y md:divide-y-0 md:divide-x divide-gray-200 text-center">
                                     {[
-                                        { grade: '1등급', score: '95점 이상', status: '일상생활에서 전적으로\n도움이 필요한 상태', color: 'bg-red-50 text-red-700' },
-                                        { grade: '2등급', score: '75점 ~ 95점', status: '일상생활에서 상당 부분\n도움이 필요한 상태', color: 'bg-orange-50 text-orange-700' },
-                                        { grade: '3등급', score: '60점 ~ 75점', status: '일상생활에서 부분적으로\n도움이 필요한 상태', color: 'bg-yellow-50 text-yellow-700' },
-                                        { grade: '4등급', score: '51점 ~ 60점', status: '일상생활에서 일정 부분\n도움이 필요한 상태', color: 'bg-green-50 text-green-700' },
-                                        { grade: '5등급', score: '45점 ~ 51점', status: '치매 환자로서\n지원이 필요한 상태', color: 'bg-blue-50 text-blue-700' }
+                                        { grade: '1등급', status: '일상생활에서 전적으로\n도움이 필요한 상태', color: 'bg-red-50 text-red-700' },
+                                        { grade: '2등급', status: '일상생활에서 상당 부분\n도움이 필요한 상태', color: 'bg-orange-50 text-orange-700' },
+                                        { grade: '3등급', status: '일상생활에서 부분적으로\n도움이 필요한 상태', color: 'bg-yellow-50 text-yellow-700' },
+                                        { grade: '4등급', status: '일상생활에서 일정 부분\n도움이 필요한 상태', color: 'bg-green-50 text-green-700' },
+                                        { grade: '5등급', status: '치매 환자로서\n지원이 필요한 상태', color: 'bg-blue-50 text-blue-700' }
                                     ].map((item, idx) => (
-                                        <div key={idx} className="p-6 hover:bg-gray-50 transition">
-                                            <div className={`inline-block px-3 py-1 rounded-full text-sm font-bold mb-3 ${item.color}`}>{item.grade}</div>
-                                            <div className="text-xl font-bold text-gray-900 mb-2">{item.score}</div>
-                                            <p className="text-gray-600 text-sm whitespace-pre-line">{item.status}</p>
+                                        <div key={idx} className="p-6 hover:bg-gray-50 transition flex flex-col justify-center items-center h-full">
+                                            <div className={`inline-block px-4 py-1.5 rounded-full text-base font-bold mb-3 ${item.color}`}>{item.grade}</div>
+                                            <p className="text-gray-700 text-sm whitespace-pre-line leading-relaxed font-medium">{item.status}</p>
                                         </div>
                                     ))}
                                 </div>
@@ -389,15 +383,15 @@
                                 {[
                                     { 
                                         q: "Q1. 시골 오지에 사는데... 본사는 경기도 시흥이네요? 서비스가 가능한가요?", 
-                                        a: "A. 걱정 마세요! 백세케어는 **서울부터 제주까지 전국 서비스**가 가능합니다. 어르신이 계신 지역 근처에 거주하시는 백세케어 소속 요양보호사 선생님께서 댁으로 바로 달려갑니다." 
+                                        a: <>A. 걱정 마세요! 백세케어는 <strong className="font-bold text-emerald-600">서울부터 제주까지 전국 서비스</strong>가 가능합니다. 어르신이 계신 지역 근처에 거주하시는 백세케어 소속 요양보호사 선생님께서 댁으로 바로 달려갑니다.</> 
                                     },
                                     { 
                                         q: "Q2. 꼭 필요한 서비스이긴 한데... 비용이 비싸지 않을까요?", 
-                                        a: "A. 비용 부담은 확 줄여드립니다! 노인장기요양보험이 적용되어 비용의 **85% ~ 100%를 국비로 지원**받으실 수 있습니다. 본인부담금은 0원(기초수급자)에서 최대 15% 수준입니다." 
+                                        a: <>A. 비용 부담은 확 줄여드립니다! 노인장기요양보험이 적용되어 비용의 <strong className="font-bold text-emerald-600">85% ~ 100%를 국비로 지원</strong>받으실 수 있습니다. 본인부담금은 0원(기초수급자)에서 최대 15% 수준입니다.</> 
                                     },
                                     { 
                                         q: "Q3. 등급 신청은 어떻게 하나요?", 
-                                        a: "A. 복잡한 서류 준비와 공단 신청 과정, 백세케어 센터에서 **무료로 대행**해 드립니다. 전화 주시면 1급 사회복지사가 친절하게 안내해 드립니다." 
+                                        a: <>A. 복잡한 서류 준비와 공단 신청 과정, 백세케어 센터에서 <strong className="font-bold text-emerald-600">무료로 대행</strong>해 드립니다. 전화 주시면 1급 사회복지사가 친절하게 안내해 드립니다.</> 
                                     }
                                 ].map((item, idx) => (
                                     <div key={idx} className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
@@ -425,15 +419,21 @@
                              <div className="text-center mb-12">
                                 <span className="inline-block bg-red-600 text-white text-xs font-bold px-2 py-1 rounded mb-3">YOUTUBE</span>
                                 <h2 className="text-3xl font-extrabold">백세케어 이야기</h2>
-                                <p className="mt-4 text-gray-400">영상으로 만나는 따뜻한 돌봄 현장</p>
+                                <p className="mt-4 text-gray-400">백세케어만의 특별한 장점과 필요성을 영상으로 확인해보세요!</p>
                             </div>
-                            {/* 유튜브 플레이스홀더 (나중에 iframe으로 교체 가능) */}
                             <div className="flex justify-center">
-                                <div className="w-full max-w-3xl aspect-video bg-gray-800 rounded-2xl overflow-hidden shadow-2xl border border-gray-700 flex items-center justify-center relative group cursor-pointer">
-                                    <Icon name="youtube" size={64} className="text-red-500 mb-4 group-hover:scale-110 transition duration-300 z-10" />
-                                    <div className="absolute inset-0 flex flex-col items-center justify-center z-0">
-                                        <p className="text-gray-400 font-medium mt-16">홍보 영상 준비중입니다</p>
-                                    </div>
+                                <div className="w-full max-w-3xl aspect-video bg-gray-800 rounded-2xl overflow-hidden shadow-2xl border border-gray-700 flex items-center justify-center relative">
+                                    <iframe 
+                                        width="100%" 
+                                        height="100%" 
+                                        src="https://www.youtube.com/embed/sBHHhsC8ceU" 
+                                        title="백세케어 홍보 영상" 
+                                        frameBorder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        referrerPolicy="strict-origin-when-cross-origin"
+                                        allowFullScreen
+                                        className="w-full h-full"
+                                    ></iframe>
                                 </div>
                             </div>
                         </div>
@@ -485,7 +485,6 @@
                                     
                                     {/* Map Placeholder */}
                                     <div className="bg-gray-800 relative h-96 lg:h-auto overflow-hidden">
-                                        {/* 수정사항 4: 지도 이미지(일러스트) 삽입 */}
                                         <img 
                                             src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
                                             alt="지도 이미지" 
@@ -506,7 +505,7 @@
                         </div>
                     </section>
 
-                    {/* --- Footer (수정사항 3: 고유번호 표기 수정) --- */}
+                    {/* --- Footer --- */}
                     <footer className="bg-gray-800 text-gray-500 py-8 border-t border-gray-700 mt-auto">
                         <div className="max-w-7xl mx-auto px-4 text-center text-sm space-y-2">
                             <p>
